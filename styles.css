@@ -17,6 +17,25 @@
 
 
 /* 1. The whole page (Saturday: colours, fonts, text) */
+
+*{
+  box-sizing: border-box;
+}
+.booking {
+  display: flex;
+  font-weight: wrap;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.booking form{
+  flex: 2 1 400px;
+}
+
+.booking aside {
+  flex: 1 1 250px;
+}
+
 btn:hover, button:hover{
   background-color: #8b2a1f;
 }
@@ -52,7 +71,7 @@ blockquote::before{
 .hero{
   padding: 4rem 1.5rem;
   border-radius: 18px;
-  background-image: linear-gradient(rgba(26, 26,26,0.6), rgba(26,26,26,0.65)), url(./images/images/hero-home.jpg);
+  background-image: linear-gradient(rgba(26, 26,26,0.6), rgba(26,26,26,0.65)), url("./images/images/hero-home.jpg");
   background-size: cover;
   background-position: center;
   color: #ffffff;
@@ -153,6 +172,22 @@ header {
   align-items: center;
   padding: 1rem 2rem;
   border-bottom: 1px solid #ece3d4;
+  flex: 1 2 240px;
+}
+
+nav{
+  width: 100%;
+ 
+}
+
+nav ul  {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 header img{
@@ -215,6 +250,7 @@ button {
   font-size: 1rem;
   font-weight: 600;
   text-decoration: none;
+
 }
 
 
@@ -227,6 +263,7 @@ button {
   border-radius: 18px;
   background-color: #ffffff;
   position: relative;
+  
 }
 
 .tag {
@@ -363,12 +400,22 @@ td {
 /* 11. Footer (stacked for now: the columns come in Week 4) */
 
 footer {
-  margin-top: 3rem;
+  display: flex;
+  flex: wrap;
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0;
   padding: 3rem 1rem 2rem;
   background-color: #1a1a1a;
   color: #ffffff;
   text-align: center;
 }
+
+.footer-cols div{
+flex: 1 1 180px;
+}
+
+
 
 footer strong {
   color: #c0392b;
@@ -376,7 +423,7 @@ footer strong {
   font-size: 1.75rem;
 }
 
-footer h2 {
+.footer-cols h2 {
   margin: 2rem 0 0.5rem;
   color: #ffffff;
   font-family: "Inter", Arial, sans-serif;
@@ -412,4 +459,56 @@ footer a {
   border-top: 1px solid #333333;
 }
 
-.
+.story{
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+}
+.story img{
+  border-radius: 18px;
+  flex-shrink: 0;
+}
+
+.numbers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 1.5rem;
+  padding: 2rem 1rem;
+  border-radius: 18px;
+  background-color: #1a1a1a;
+  list-style: none;
+  text-align: center;
+}
+
+.numbers li {
+  flex: 1 1 120px;
+  color: #d1d5db;
+}
+
+.numbers strong{
+  display: block;
+  color: #d4a57a;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 2.5rem;
+}
+
+@media (min-width: 768px) {
+  .story{
+    flex-direction: row;
+  }
+  .header {
+    justify-content:flex-start ;
+    padding: 1rem 2rem;
+  }
+  
+  .nav{
+    width: auto;
+    margin-left: auto;
+}
+
+footer{
+  text-align: left;
+}
+}
